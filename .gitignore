@@ -1,0 +1,24 @@
+# Unreal build output — never committed for a plugin release.
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Compiled artefacts
+*.obj
+*.pch
+*.dll
+*.lib
+*.exe
+*.pdb
+
+# Built map data
+*_BuiltData.uasset
+
+### MacOS ###
+.DS_Store

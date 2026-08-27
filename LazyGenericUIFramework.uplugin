@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Lazy Generic UI Framework",
+	"Description": "A comprehensive, Lyra-inspired UI framework featuring layer-based stacking, policy-driven configuration, and extensible layout system with CommonUI integration. Provides project-agnostic UI management with proper separation of concerns.",
+	"Category": "UI",
+	"CreatedBy": "Lazy Developers",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "LazyGenericUIFramework",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "CommonUI",
+			"Enabled": true
+		}
+	]
+}

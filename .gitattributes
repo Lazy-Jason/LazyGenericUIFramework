@@ -1,0 +1,12 @@
+# Unreal binary assets — never merge these as text.
+*.uasset binary
+*.umap   binary
+*.ubulk  binary
+*.uexp   binary
+
+# Keep source as text with normalised endings.
+*.h    text eol=lf
+*.cpp  text eol=lf
+*.cs   text eol=lf
+*.md   text eol=lf
+*.uplugin text eol=lf
